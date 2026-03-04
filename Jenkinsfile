@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git branch: 'main', url: 'https://github.com/aratij56/flask.git'
+                git branch: 'main', url: 'https://github.com/aratijadhav5620/flask-ci'
             }
         }
 
@@ -24,7 +24,7 @@ pipeline {
             }
         }
 
-        stage('Dummy Stepsssss') {
+        stage('Dummy Step') {
             steps {
                 sh 'echo "CI is running successfully"'
             }
