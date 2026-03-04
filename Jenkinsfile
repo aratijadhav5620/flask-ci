@@ -24,7 +24,7 @@ pipeline {
             }
         }
 
-        stage('Dummy Stepsss') {
+        stage('Dummy Stepssss') {
             steps {
                 sh 'echo "CI is running successfully"'
             }
